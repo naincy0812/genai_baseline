@@ -24,7 +24,7 @@ This module sets up the foundational environment for the rest of the program. We
 ## Quick Links to Online Resources
 
 - [Hugging Face LLM Course](https://huggingface.co/course/chapter1) (Intro chapters)  
-- [DeepLearning.AI — Generative AI with LLMs](https://www.deeplearning.ai/short-courses/generative-ai-with-llms/) (Overview)
+- [DeepLearning.AI — Generative AI with LLMs](https://www.deeplearning.ai/courses/generative-ai-with-llms/) (Overview)
 
 ---
 
